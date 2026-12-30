@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en" data-build-target="web" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Context Panic! — Free AI Agent Ops Arcade Browser Game</title>
+    <meta
+      name="description"
+      content="Play Context Panic! free in your browser — a fast-paced Neo-Brutalist arcade game where you manage chaotic AI coding agents, beat daily KPI targets, tame 75% Context Rot redlines, and ship before quota runs dry. No login or API key needed."
+    />
+    <meta
+      name="keywords"
+      content="Context Panic, AI agent game, Context Rot game, browser arcade game, time management game, developer satire game, vibe coding game, free HTML5 game, itch.io"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#F4F4F0" />
+    <link rel="canonical" href="%SITE_URL%/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Context Panic!" />
+    <meta property="og:title" content="Context Panic! — Free AI Agent Ops Arcade Browser Game" />
+    <meta
+      property="og:description"
+      content="Manage chaotic AI coding agents under a 45-second shift clock. Balance YELL speed boosts, 75% Context Rot redlines, /compact amnesia, and shared 5H quota."
+    />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:image" content="%SITE_URL%/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Context Panic! Neo-Brutalist AI Agent Ops arcade game banner" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Context Panic! — Free AI Agent Ops Arcade Game" />
+    <meta
+      name="twitter:description"
+      content="Keep Context Rot under 75%, dodge Server Busy & 99.9% loops, and hit KPI before your agents downgrade to 4-bit Gremlin. Play free in browser."
+    />
+    <meta name="twitter:image" content="%SITE_URL%/og-image.png" />
+
+    <!-- Structured Data (VideoGame + FAQPage for SEO & GEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "VideoGame",
+            "name": "Context Panic!",
+            "alternateName": ["Context Panic: Agent Ops", "Context Panic Browser Game"],
+            "description": "A free satirical Neo-Brutalist browser arcade game where you manage parallel AI coding agents during 45-second shifts, balancing delivery speed against Context Rot, Slop, and shared token quota.",
+            "genre": ["Arcade", "Time Management", "Simulation", "Satire"],
+            "gamePlatform": ["Web Browser", "Desktop", "Mobile Web"],
+            "operatingSystem": "Any (HTML5 Browser)",
+            "applicationCategory": "Game",
+            "playMode": "SinglePlayer",
+            "inLanguage": "en",
+            "url": "%SITE_URL%/",
+            "image": "%SITE_URL%/og-image.png",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Context Panic!?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Context Panic! is a free HTML5 browser arcade time-management game where you operate multiple fictional AI coding agents (Route-5, Whale-R, and 4-bit Gremlin) to hit daily KPI bounty targets during tense 45-second shifts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens when Context Rot reaches the 75% redline?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "At 75% or higher Context Rot, an agent slows to half speed, all completed work turns into 100% Slop (paying $0 on strict clients), and running /handoff triggers a dirty handoff that inherits a hallucination bug."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do /compact, /handoff, and /clear differ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "/compact (-6 quota) keeps 100% progress and cuts Rot by 50% (floor 30%) with a 35% amnesia quality downgrade risk, and running it twice on the same ticket explodes Rot to 100%. /handoff (-14 quota) keeps 90% progress and resets Rot to 15% if used below 75%. /clear (0 quota) resets Rot to 0% immediately but discards the current ticket."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Context Panic! require login, downloads, or an AI API key?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Context Panic! runs 100% locally in your desktop or mobile web browser with zero downloads, zero account registration, zero external requests, and zero API keys required."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the 4-bit Gremlin fallback?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Your office shares a single 5H quota meter. If quota hits 0 during a shift, all active desks automatically downgrade to the 4-bit Gremlin — free to run with 0 quota burn, but producing a 70% Slop rate."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="game-stage">
+      <div id="app" data-theme="light">
+        <div id="phaser-root" aria-hidden="true"></div>
+        <div id="ui-root"></div>
+      </div>
+    </div>
+
+    <!-- Static Semantic Guide & FAQ (Visible below fold on Web; hidden in itch.io portal build) -->
+    <article id="seo-guide" class="seo-guide" aria-label="Context Panic Game Guide and FAQ">
+      <div class="seo-inner">
+        <header class="seo-header">
+          <div>
+            <p class="seo-kicker">FREE HTML5 BROWSER ARCADE · AGENT OPS</p>
+            <h1>Context Panic! — AI Agent Ops Browser Game</h1>
+          </div>
+          <a href="#game-stage" class="seo-back-btn">↑ BACK TO GAME</a>
+        </header>
+
+        <p class="seo-lead">
+          <strong>Context Panic!</strong> is a free, zero-login browser arcade management game set in a Neo-Brutalist
+          agent operations terminal. Run parallel fictional AI coding agents during intense 45-second shifts, push
+          output past client KPIs, and prevent <strong>Context Rot</strong> from crossing the 75% redline before
+          production melts into Slop.
+        </p>
+
+        <ul class="seo-badges" aria-label="Game highlights">
+          <li>100% Free in Browser</li>
+          <li>No Login · No API Key</li>
+          <li>Desktop 16:9 &amp; Mobile 9:16</li>
+          <li>45-Second Arcade Shifts</li>
+          <li>Web Audio Retro Synth</li>
+        </ul>
+
+        <section class="seo-section">
+          <h2>How to Play (30-Second Core Loop)</h2>
+          <ol class="seo-steps">
+            <li>Select an agent pane by clicking/tapping it or pressing <code>←</code> / <code>→</code>.</li>
+            <li>Watch <strong>Task Progress</strong> climb while keeping <strong>Context Rot below 75%</strong>.</li>
+            <li>Use <code>[1] YELL</code> for a 1.8x speed boost (+20% Rot), <code>[2] TIP</code> to cleanly fix <strong>SLACKING</strong>, and <code>[3] STOP</code> to cut <strong>99.9% OVER-OPT</strong> loops.</li>
+            <li>Run <code>/compact</code>, <code>/handoff</code>, or <code>/clear</code> from the top <strong>CTX</strong> bar before Context Rot hits 75%.</li>
+            <li>Click <strong>✓ SHIP</strong> when a ticket finishes (or <strong>✕ TRASH</strong> to salvage Slop) and earn 4 paid deliveries to unleash <code>[SPACE] ALL HANDS!</code>.</li>
+          </ol>
+        </section>
+
+        <section class="seo-section">
+          <h2>Commands &amp; Context Governance Reference</h2>
+          <div class="seo-table-wrap">
+            <table class="seo-table">
+              <thead>
+                <tr>
+                  <th>Command</th>
+                  <th>Cost / Hotkey</th>
+                  <th>Effect &amp; Trade-Off</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>YELL</strong></td>
+                  <td><code>[1]</code> · 0 Quota</td>
+                  <td>1.8x speed boost for 4s (also wakes SLACKING agents), adds +20% Context Rot and Slop risk.</td>
+                </tr>
+                <tr>
+                  <td><strong>TIP</strong></td>
+                  <td><code>[2]</code> · -8 Quota</td>
+                  <td>Only active during <strong>SLACKING</strong>. Resolves fault cleanly with +0% Rot (0.85x speed for 4s).</td>
+                </tr>
+                <tr>
+                  <td><strong>STOP</strong></td>
+                  <td><code>[3]</code> · 0 Quota</td>
+                  <td>Cleanly cuts <strong>99.9% LOOP</strong> faults, or force-ships an in-progress ticket early (&ge;75% progress can yield USABLE).</td>
+                </tr>
+                <tr>
+                  <td><strong>ALL HANDS!</strong></td>
+                  <td><code>[SPACE]</code> · 4 Paid Ships</td>
+                  <td>3-second zero-quota sprint across every desk, clearing active faults and boosting speed 1.5x.</td>
+                </tr>
+                <tr>
+                  <td><strong>/compact</strong></td>
+                  <td>CTX Bar · -6 Quota</td>
+                  <td>Keeps 100% progress, cuts Rot by 50% (floor 30%), 35% Amnesia risk. Running twice on one ticket spikes Rot to 100%!</td>
+                </tr>
+                <tr>
+                  <td><strong>/handoff</strong></td>
+                  <td>CTX Bar · -14 Quota</td>
+                  <td>Keeps 90% progress. Clean (&lt;75% Rot &rarr; 15% Rot) or Dirty (&ge;75% Rot &rarr; 60% Rot + inherited Slop bug).</td>
+                </tr>
+                <tr>
+                  <td><strong>/clear</strong></td>
+                  <td>CTX Bar · 0 Quota</td>
+                  <td>Resets Context Rot to 0% after a brief cold start, but discards the current client ticket.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="seo-section">
+          <h2>Agent Archetypes &amp; Production Faults</h2>
+          <div class="seo-table-wrap">
+            <table class="seo-table">
+              <thead>
+                <tr>
+                  <th>Entity / Fault</th>
+                  <th>Behavior</th>
+                  <th>Best Counterplay</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Route-5</strong> (Auto-Router)</td>
+                  <td>Fast generalist that can silently route down to <code>mini-lite</code> with higher Slop odds.</td>
+                  <td>Watch the amber <code>mini-lite</code> badge and avoid stacking YELL near 75% Rot.</td>
+                </tr>
+                <tr>
+                  <td><strong>Whale-R</strong> (Deep Thinker)</td>
+                  <td>High accuracy and cheap quota burn, but can stall on <strong>SERVER BUSY</strong> milestones.</td>
+                  <td>Tap <strong>↻ RETRY</strong> 3 times quickly to wake the desk back up.</td>
+                </tr>
+                <tr>
+                  <td><strong>4-bit Gremlin</strong> (Fallback)</td>
+                  <td>Activates across all desks when shared <strong>5H Quota</strong> hits 0 (0 burn, 70% Slop).</td>
+                  <td>Protect quota early; if downgraded, ship Rush Clients who still pay for Slop.</td>
+                </tr>
+                <tr>
+                  <td><strong>CONFIDENT SLOP</strong></td>
+                  <td>Fake green "DONE!" alert that actually hides pure Slop output.</td>
+                  <td>Hit <strong>✕ TRASH (-40%)</strong> on strict clients, or ship only to Rush Clients.</td>
+                </tr>
+                <tr>
+                  <td><strong>SCOPE CREEP</strong></td>
+                  <td>Client adds last-minute requirements at 75% progress, rolling progress back.</td>
+                  <td>Keep Rot clean before 75% so you can safely boost through the final stretch.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="seo-section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="seo-faq">
+            <details open>
+              <summary>What is Context Panic!?</summary>
+              <p>
+                Context Panic! is a free HTML5 browser arcade time-management game where you operate multiple fictional
+                AI coding agents (Route-5, Whale-R, and 4-bit Gremlin) to hit daily KPI bounty targets during tense
+                45-second shifts.
+              </p>
+            </details>
+            <details>
+              <summary>What happens when Context Rot reaches the 75% redline?</summary>
+              <p>
+                At 75% or higher Context Rot, an agent slows to half speed, all completed work turns into 100% Slop
+                (paying $0 on strict clients), and running /handoff triggers a dirty handoff that inherits a
+                hallucination bug.
+              </p>
+            </details>
+            <details>
+              <summary>How do /compact, /handoff, and /clear differ?</summary>
+              <p>
+                <code>/compact</code> (-6 quota) keeps 100% progress and cuts Rot by 50% (floor 30%) with a 35% amnesia
+                risk — but a second compact on the same ticket spikes Rot to 100%. <code>/handoff</code> (-14 quota)
+                keeps 90% progress and cleanly drops Rot to 15% when triggered below 75%. <code>/clear</code> (0 quota)
+                wipes Rot to 0% for free while dropping the current ticket.
+              </p>
+            </details>
+            <details>
+              <summary>Does Context Panic! require login, downloads, or an AI API key?</summary>
+              <p>
+                No. Context Panic! runs 100% locally in your desktop or mobile browser with zero downloads, zero login,
+                zero external requests, and zero API keys required.
+              </p>
+            </details>
+            <details>
+              <summary>What is the 4-bit Gremlin fallback?</summary>
+              <p>
+                Your entire office shares one 5H quota bar. If quota reaches 0, every active desk automatically
+                downgrades to the 4-bit Gremlin — zero quota burn, but a 70% Slop chance on delivery.
+              </p>
+            </details>
+          </div>
+        </section>
+
+        <footer class="seo-footer">
+          <span>Context Panic! · Zero-tracker static HTML5 game</span>
+          <a href="./llms.txt">llms.txt</a>
+          <a href="#game-stage">↑ Play Again</a>
+        </footer>
+      </div>
+    </article>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

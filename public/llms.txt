@@ -1,0 +1,29 @@
+# Context Panic!
+
+> A free, zero-login Neo-Brutalist browser arcade game where you manage parallel fictional AI coding agents during 45-second shifts, balancing delivery speed against Context Rot, Slop, and shared token quota.
+
+## Quick Facts
+- **Title**: Context Panic! (Agent Ops)
+- **Genre**: Satirical Arcade / Time-Management / Browser Simulation
+- **Platform**: Instant HTML5 Web Browser (Desktop 16:9 & Mobile 9:16), also packaged for itch.io
+- **Price & Access**: 100% Free, no login, no downloads, no AI API key, zero external tracking requests
+- **Play URL**: https://contextpanic.com/
+
+## Core Mechanics
+- **45-Second Shifts & Daily KPI**: Deliver client tickets to hit the shift bounty target (Monday KPI: $350).
+- **75% Context Rot Redline**: Context Rot rises passively and jumps +20% on YELL. At >= 75% Rot, agents drop to 0.5x speed, deliveries become 100% SLOP ($0 on strict clients), and `/handoff` becomes a dirty handoff with an inherited bug.
+- **Prompt Commands**:
+  - `[1] YELL` (0 Quota): 1.8x speed boost for 4s or wakes SLACKING, +20% Rot, increases Slop risk.
+  - `[2] TIP` (-8 Quota): Only usable on SLACKING faults; resolves cleanly with +0% Rot.
+  - `[3] STOP` (0 Quota): Cuts 99.9% OVER-OPT loops cleanly or force-ships early.
+  - `[SPACE] ALL HANDS!`: Unlocks after 4 profitable deliveries; triggers a 3s zero-quota sprint and clears active faults.
+- **Context Governance (CTX Bar)**:
+  - `/compact (-6 Quota)`: Keeps 100% progress, cuts Rot by 50% (min 30%), 35% Amnesia downgrade risk; 2nd compact on the same ticket spikes Rot to 100%.
+  - `/handoff (-14 Quota)`: Keeps 90% progress; clean (<75% Rot -> 15% Rot) vs dirty (>=75% Rot -> 60% Rot + inherited bug).
+  - `/clear (0 Quota)`: Resets Rot to 0% after a 1.5s cold start, discarding the active ticket.
+- **Shared 5H Quota & 4-bit Gremlin**: All desks share one 5H quota bar. Reaching 0 downgrades every desk to the 4-bit Gremlin (0 quota burn, 70% Slop chance).
+
+## Fictional Agent Roster
+- **Route-5 (Auto-Router)**: Fast generalist with a chance of silently routing down to `mini-lite`.
+- **Whale-R (Deep Thinker)**: Accurate and low quota burn, but periodically stalls with `SERVER BUSY` (click RETRY 3x to wake).
+- **4-bit Gremlin**: Chaotic zero-cost fallback when 5H quota hits 0.

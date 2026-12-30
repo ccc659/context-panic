@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-itch
+.git
+.vitest
+tests
+scripts
+Microsoft
+launch-app.ps1
+launch-app.vbs
+serve-dist.mjs
+*.zip
+*.log
