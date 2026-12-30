@@ -1,12 +1,29 @@
-# Context Panic! — 5 渠道首发文案包（复制即发）
+# Context Panic! — 5 渠道首发文案包与新号风控指南
 
 > **统一规范链接**：`https://context-panic.pages.dev/`  
 > **统一游戏名**：`Context Panic!`  
-> **配图建议**：封面直接用 `public/og-image.png`，正文可配 1 张暗色模式实机截图或 15 秒带音效录屏（猛点 YELL → 冲破 75% 红线 → SERVER BUSY → SHIP）。
+> **已生成实机素材（均在项目根目录 `media/` 与 `public/`）**：
+> - 封面图（1200×630）：`public/og-image.png`
+> - 实机试玩视频（1280×720 MP4）：`media/context-panic-demo.mp4`
+> - 实机循环动图（800×450 GIF）：`media/context-panic-demo.gif`
+> - 亮色 / 暗色双主题实机截图：`media/screenshot-light.png`、`media/screenshot-dark.png`
 
 ---
 
-## 1. itch.io 详情页（HTML5 网页游戏）
+## 0. 新号风控严厉度总表与安全发布顺序（必看）
+
+| 渠道 | 新号风控等级 | 核心雷区 | 新号安全打法 & 建议时间 |
+| :--- | :--- | :--- | :--- |
+| **GitHub** | 🟢 **宽松**（已上线） | 严禁刷 Star / 批量刷 Issue | 已发布至 `ccc659/context-panic`，保持自然更新即可。 |
+| **itch.io** | 🟢 **宽松** | 勿重复建同名项目；新号首作搜索展示可能有 24~48h 审核延迟 | **第 1 天立刻上**：传包 + 封面 + 2 张截图 + GIF，资料越完整索引越快。 |
+| **阮一峰周刊** | 🟢 **宽松** | 勿发纯营销水贴；必须有可体验网址与清晰简介 | **第 1 天可投**：用 GitHub 账号去 `ruanyf/weekly` 开 1 个 Issue 投稿。 |
+| **Hacker News (`Show HN`)** | 🟠 **中等偏严** | 严禁找人/小号互赞（会直接 flagged 沉底）；标题忌夸张感叹词；忌删帖重发 | **第 1~2 天可发**：美国工作日早 8~10 点（北京时间晚 21~23 点）发一次，1 分钟内补作者技术首评，真人答疑。 |
+| **V2EX (`/go/create`)** | 🔴 **严格** | 新注册号有发帖冷却期（通常需等数天）且需绑定手机+铜币；发错节点或广告味重会被下沉 | **等冷却期过后再发**：只发 `/go/create`（分享创造），先正常回复几个帖子，正文以技术复盘 + 免费开源切入。 |
+| **Reddit (`r/WebGames` 等)** | 🔴 **极严（最高危）** | 新号（龄 < 7~30 天 / Comment Karma < 15~50）直接带外链发帖大概率被 AutoMod 秒删，甚至全站 **Shadowban（影封）**；一天连发多版直接触发反垃圾 | **先养号 3~7 天**：每天正常浏览+写几条真诚英文评论攒够 20+ Karma；先发 `r/playmygame`（上传原生 MP4 视频，链接放正文/评论），隔 2~3 天再发 `r/WebGames` 与 `r/vibecoding`。 |
+
+---
+
+## 1. itch.io 详情页（HTML5 网页游戏） 🟢 新号可直接发
 
 - **Title**: `Context Panic!`
 - **Short description / Tagline**: `Manage chaotic AI coding agents under a 45-second shift clock before 75% Context Rot melts production.`
@@ -39,7 +56,7 @@
 
 ---
 
-## 2. Hacker News — `Show HN`
+## 2. Hacker News — `Show HN` 🟠 中等偏严（禁刷赞/禁重发）
 
 - **URL**: `https://context-panic.pages.dev/`
 - **Title**:
@@ -65,7 +82,7 @@
 
 ---
 
-## 3. Reddit（`r/WebGames` & `r/vibecoding` / `r/ChatGPTCoding`）
+## 3. Reddit（`r/WebGames` & `r/vibecoding` / `r/ChatGPTCoding`） 🔴 极严（务必先养号 3~7 天攒 20+ Karma）
 
 ### 版本 A：`r/WebGames`（Link Post 指向 `https://context-panic.pages.dev/`）
 - **Title**:
@@ -103,7 +120,7 @@
 
 ---
 
-## 4. V2EX（`/go/create` 创造板块）
+## 4. V2EX（`/go/create` 创造板块） 🔴 严格（需过新号发帖冷却期，仅发 `/go/create`）
 
 - **标题**:
   ```text
@@ -127,7 +144,7 @@
 
 ---
 
-## 5. 阮一峰《科技爱好者周刊》投稿（GitHub `ruanyf/weekly` 开 Issue）
+## 5. 阮一峰《科技爱好者周刊》投稿（GitHub `ruanyf/weekly` 开 Issue） 🟢 新号可直接投
 
 - **Issue 标题**:
   ```text

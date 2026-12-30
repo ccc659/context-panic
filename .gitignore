@@ -16,6 +16,7 @@ context-panic-itch.zip
 *.local
 
 # Local Windows helpers & scaffold artifacts
+media/_raw/
 Microsoft/
 launch-app.ps1
 launch-app.vbs

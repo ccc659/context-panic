@@ -7,6 +7,10 @@
 > **Play instantly in your browser (Free · Zero Login · No API Key):**  
 > 👉 **[https://context-panic.pages.dev/](https://context-panic.pages.dev/)**
 
+### Live Gameplay Preview (Light & Dark IDE Themes)
+
+![Context Panic! Live Gameplay](./media/context-panic-demo.gif)
+
 **Context Panic!** is a fast-paced Neo-Brutalist HTML5 browser arcade game about managing parallel AI coding agents during chaotic 45-second shifts. Hit your daily KPI bounty target before **Context Rot** crosses the **75% Redline** and melts production into **Slop**.
 
 ---
